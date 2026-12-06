@@ -1,3 +1,4 @@
+![Connor Curley — Building reliable systems and practical software](assets/banner.png)
 # Connor Curley
 
 **Building reliable systems and practical software.**
